@@ -1,0 +1,15 @@
+{
+  "name": "twiggy-genie",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Twiggy Genie: order food safely from any AI assistant over MCP",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "build": "npm --prefix frontend run build",
+    "start": "npm --prefix backend start",
+    "test": "npm --prefix backend test",
+    "test:mcp": "npm --prefix backend run test:mcp",
+    "eval": "npm --prefix backend run eval",
+    "seed": "npm --prefix backend run seed"
+  }
+}
